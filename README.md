@@ -21,6 +21,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/d0486496-jpg/dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/d0486496-jpg/dsa/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/d0486496-jpg/dsa/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -66,4 +67,8 @@
 | ------- |
 | [0125-valid-palindrome](https://github.com/d0486496-jpg/dsa/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/d0486496-jpg/dsa/tree/master/0151-reverse-words-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/d0486496-jpg/dsa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
