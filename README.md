@@ -16,6 +16,7 @@
 | [0001-two-sum](https://github.com/d0486496-jpg/dsa/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/d0486496-jpg/dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/d0486496-jpg/dsa/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/d0486496-jpg/dsa/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/d0486496-jpg/dsa/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0125-valid-palindrome](https://github.com/d0486496-jpg/dsa/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/d0486496-jpg/dsa/tree/master/0151-reverse-words-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/d0486496-jpg/dsa/tree/master/1796-second-largest-digit-in-a-string) |
 ## Backtracking
 |  |
 | ------- |
