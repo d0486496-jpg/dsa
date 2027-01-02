@@ -52,6 +52,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/d0486496-jpg/dsa/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/d0486496-jpg/dsa/tree/master/0009-palindrome-number) |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
 ## String
 |  |
 | ------- |
@@ -91,4 +92,24 @@
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/d0486496-jpg/dsa/tree/master/0181-employees-earning-more-than-their-managers) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/d0486496-jpg/dsa/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
